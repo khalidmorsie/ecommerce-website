@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoply | Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Shoply.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <button class="cart-btn" id="cart-btn">
+                Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO SHOPLY</p>
+                <h1>Find Your Next Favorite Product</h1>
+                <p>Discover products made for your everyday life.</p>
+                <a href="#products" class="shop-btn">Shop Now</a>
+            </div>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="section-heading">
+                <p>OUR COLLECTION</p>
+                <h2>Featured Products</h2>
+            </div>
+
+            <div class="products-container" id="products-container">
+                <!-- Products will be added with JavaScript -->
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>About Shoply</h2>
+            <p>
+                Shoply makes online shopping simple.
+                Find products you love in one place.
+            </p>
+        </section>
+
+        <section class="cart-section" id="cart">
+            <h2>Your Shopping Cart</h2>
+
+            <div id="cart-items"></div>
+
+            <div class="cart-total">
+                Total: $<span id="cart-total">0</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Shoply. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
